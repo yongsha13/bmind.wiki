@@ -33,4 +33,5 @@ app
     template.html   模板
   index.html        静态入口页面
   index.jsp         动态入口页面
-gulpfile.js         nodejs gulp 对less,css,js进行打包的执行程序
+
+  gulpfile.js       nodejs gulp 对less,css,js进行打包的执行程序
